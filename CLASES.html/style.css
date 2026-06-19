@@ -1,0 +1,13 @@
+header {
+    color: rgb(84, 85, 87);
+    text-align: center;
+    background-color: rgb(178, 181, 182);
+    padding: 2px;
+}
+
+footer {
+    color: rgb(43, 42, 42);
+    background-color: rgba(155, 155, 155, 0.452);
+    text-align: center;
+    
+}
